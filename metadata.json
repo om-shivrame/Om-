@@ -1,0 +1,6 @@
+{
+  "name": "Jalgaon Live",
+  "description": "An interactive 3D real-world Jalgaon, Maharashtra city simulator featuring 65 iconic landmarks including Ramanand Nagar, Wagh Nagar, Pimprala, Tambapura, MIDC, Golani Market, B.J. Market, Phule Market, Jalgaon Junction, and Mehrun Lake, with 5-star police chases, sports cars, missions, FM radio, street food vendors, Marathi voice acting, cultural festivals, and online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
